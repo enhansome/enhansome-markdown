@@ -21,7 +21,7 @@
                 "open_issues": 0,
                 "owner": "gettalong",
                 "repo": "versadok",
-                "stars": 17,
+                "stars": 18,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:13:14.629Z"
@@ -152,7 +152,7 @@
             "open_issues": 56,
             "owner": "WebpageFX",
             "repo": "emoji-cheat-sheet.com",
-            "stars": 6310,
+            "stars": 6308,
             "topics": []
           },
           "first_seen": "2026-08-28T21:13:14.629Z"
@@ -317,7 +317,7 @@
             "open_issues": 144,
             "owner": "github",
             "repo": "cmark-gfm",
-            "stars": 1146,
+            "stars": 1147,
             "topics": []
           },
           "first_seen": "2026-08-28T21:13:14.629Z"
@@ -373,7 +373,7 @@
                 "open_issues": 319,
                 "owner": "adam-p",
                 "repo": "markdown-here",
-                "stars": 60241,
+                "stars": 60243,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:13:14.629Z"
@@ -492,11 +492,11 @@
                 "id": 32246828,
                 "language": "JavaScript",
                 "license": "MIT",
-                "last_commit": "2026-11-27T03:31:43Z",
+                "last_commit": "2026-11-30T02:42:18Z",
                 "open_issues": 78,
                 "owner": "DavidAnson",
                 "repo": "markdownlint",
-                "stars": 6455,
+                "stars": 6456,
                 "topics": [
                   "commonmark",
                   "lint",
@@ -522,7 +522,7 @@
                 "open_issues": 7,
                 "owner": "DavidAnson",
                 "repo": "vscode-markdownlint",
-                "stars": 1306,
+                "stars": 1309,
                 "topics": [
                   "lint",
                   "markdown",
@@ -640,7 +640,7 @@
                 "id": 1297480499,
                 "language": "Python",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-28T15:16:04Z",
+                "last_commit": "2026-11-30T19:20:30Z",
                 "open_issues": 3,
                 "owner": "txemi",
                 "repo": "darnlink",
@@ -763,7 +763,7 @@
                 "open_issues": 50,
                 "owner": "slatedocs",
                 "repo": "slate",
-                "stars": 35977,
+                "stars": 35976,
                 "topics": [
                   "api",
                   "api-documentation",
@@ -941,8 +941,8 @@
                 "id": 193946347,
                 "language": "Go",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-24T01:28:32Z",
-                "open_issues": 1,
+                "last_commit": "2026-11-30T22:53:04Z",
+                "open_issues": 2,
                 "owner": "kubernetes-sigs",
                 "repo": "mdtoc",
                 "stars": 50,
@@ -1140,7 +1140,7 @@
                 "open_issues": 12,
                 "owner": "marph91",
                 "repo": "jimmy",
-                "stars": 549,
+                "stars": 550,
                 "topics": [
                   "bear",
                   "cherrytree",
@@ -1189,7 +1189,7 @@
                 "open_issues": 0,
                 "owner": "juanmanueldaza",
                 "repo": "linkedin2md",
-                "stars": 50,
+                "stars": 51,
                 "topics": [
                   "career-tools",
                   "linkedin",
@@ -1380,10 +1380,10 @@
                 "language": "JavaScript",
                 "license": "MIT",
                 "last_commit": "2026-11-04T12:00:40Z",
-                "open_issues": 162,
+                "open_issues": 161,
                 "owner": "mixmark-io",
                 "repo": "turndown",
-                "stars": 11530,
+                "stars": 11533,
                 "topics": [
                   "browser",
                   "commonmark",
@@ -1551,7 +1551,7 @@
                 "open_issues": 89,
                 "owner": "Mermade",
                 "repo": "widdershins",
-                "stars": 1580,
+                "stars": 1579,
                 "topics": [
                   "api",
                   "asyncapi",
@@ -1763,11 +1763,11 @@
                 "id": 18280236,
                 "language": "TypeScript",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-27T21:38:42Z",
+                "last_commit": "2026-11-30T19:58:42Z",
                 "open_issues": 23,
                 "owner": "GitbookIO",
                 "repo": "gitbook",
-                "stars": 29113,
+                "stars": 29114,
                 "topics": [
                   "documentation",
                   "git",
@@ -1871,7 +1871,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T18:49:52.597Z",
+    "last_updated": "2026-11-30T23:36:05.808Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collection about awesome markdown (& beyond) - let's fix markdown quirks & oddities and let's fill-in / add the missing parts (tables? footnotes? generic blocks? etc.)",
